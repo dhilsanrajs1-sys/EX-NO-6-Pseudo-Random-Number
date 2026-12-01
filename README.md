@@ -38,6 +38,7 @@ int main() {
 
 <img width="720" height="537" alt="image" src="https://github.com/user-attachments/assets/57435bda-3385-49fa-bd75-5811a6724865" />
 
-#RESULT:
+RESULT:
+
 The program successfully generated
 
